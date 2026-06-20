@@ -1,0 +1,16 @@
+# Core
+httpx>=0.27
+tenacity>=8.3
+duckdb>=0.10
+numpy>=1.26
+pytz>=2024.1
+
+# API
+fastapi>=0.111
+uvicorn[standard]>=0.29
+pydantic>=2.7
+
+# ML (optional — uncomment when ready)
+# scikit-learn>=1.4
+# transformers>=4.40
+# torch>=2.2
